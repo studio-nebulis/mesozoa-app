@@ -1,0 +1,8 @@
+Mesozoa
+Copyright (c) 2026 Studio Nébulis. Tous droits réservés. All rights reserved.
+
+Le code de l'appli, ses textes, ses modèles 3D, ses dessins et son interface ne peuvent être copiés,
+modifiés ni redistribués sans l'accord écrit de Studio Nébulis (studio.nebulis@gmail.com).
+
+Les éléments de tiers gardent leur propre licence : photos, silhouettes, scans de musées et sons
+(licence de chacun dans credits.html), bibliothèques et polices (THIRD_PARTY_NOTICES.txt).
