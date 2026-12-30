@@ -2,7 +2,7 @@
 // Page d'accueil : réseau d'abord, pour qu'une nouvelle version s'affiche dès son arrivée.
 // Le reste : réponse immédiate depuis le cache, mise à jour en arrière-plan.
 // CACHE est remplacé à chaque compilation (vite.config.js) : l'ancien cache est alors effacé.
-const CACHE = 'dinosaures-0.26.0-mya4utcn';
+const CACHE = 'dinosaures-0.27.0-myaahd5w';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
